@@ -1,0 +1,14 @@
+{
+  "enabledMcpjsonServers": ["context7", "deepwiki"],
+  "permissions": {
+    "allow": [
+      "Bash(mvn test:*)",
+      "Bash(mvn -q test:*)",
+      "Bash(mvn package:*)",
+      "Bash(mvn -q package:*)",
+      "Bash(java -jar target/*)",
+      "mcp__context7",
+      "mcp__deepwiki"
+    ]
+  }
+}
